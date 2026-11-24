@@ -1,0 +1,8 @@
+{
+  "name": "@pumpfun/pump-ai",
+  "version": "0.1.0",
+  "description": "The autonomous memecoin launch agent",
+  "main": "dist/agent.js",
+  "type": "module",
+  "exports": "./dist/agent.js"
+}
