@@ -2,7 +2,39 @@
   "name": "@pumpfun/pump-ai",
   "version": "0.1.0",
   "description": "The autonomous memecoin launch agent",
-  "main": "dist/agent.js",
   "type": "module",
-  "exports": "./dist/agent.js"
+  "main": "./dist/agent.js",
+  "types": "./dist/agent.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/agent.d.ts",
+      "import": "./dist/agent.js"
+    }
+  },
+  "files": [
+    "dist",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test",
+    "prepack": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pump-fun-hq/pump-ai.git"
+  },
+  "homepage": "https://pump.fun/",
+  "keywords": [
+    "pump.fun",
+    "solana",
+    "memecoin",
+    "ai-agent"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
 }
