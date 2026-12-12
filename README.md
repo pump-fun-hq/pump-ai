@@ -20,7 +20,7 @@ Pump AI watches the trenches, finds the next narrative, creates the artwork and 
 ## Quick start
 
 ```bash
-npm install @pumpfun/pump-ai
+npm install github:pump-fun-hq/pump-ai
 ```
 
 ```ts
