@@ -1,14 +1,14 @@
 {
   "name": "@pumpfun/pump-ai",
-  "version": "0.1.0",
-  "description": "The autonomous memecoin launch agent",
+  "version": "0.2.0",
+  "description": "The autonomous memecoin launch agent with PumpFun tokenized-agent payments",
   "type": "module",
-  "main": "./dist/agent.js",
-  "types": "./dist/agent.d.ts",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
   "exports": {
     ".": {
-      "types": "./dist/agent.d.ts",
-      "import": "./dist/agent.js"
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
     }
   },
   "files": [
@@ -36,6 +36,12 @@
   ],
   "license": "MIT",
   "devDependencies": {
+    "@types/node": "^22.20.8",
     "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@pump-fun/agent-payments-sdk": "^3.0.2",
+    "@solana/spl-token": "^0.4.15",
+    "@solana/web3.js": "^1.99.0"
   }
 }

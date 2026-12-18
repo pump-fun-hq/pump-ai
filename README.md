@@ -15,6 +15,7 @@ Pump AI watches the trenches, finds the next narrative, creates the artwork and 
 - Real-time narrative detection
 - Autonomous coin branding
 - Instant pump.fun launches
+- Tokenized-agent payments through PumpFun's official SDK
 - Community replies managed by the agent
 
 ## Quick start
@@ -35,6 +36,8 @@ const result = await agent.launch("pump ai");
 
 - [Agent guide](./docs/AGENT.md)
 - [Launch format](./docs/LAUNCHES.md)
+- [Tokenized-agent payments](./docs/PAYMENTS.md)
+- [PumpFun's official agent-payments skill](https://github.com/pump-fun/pump-fun-skills/tree/main/tokenized-agents)
 - [Changelog](./CHANGELOG.md)
 
 ## Assets
